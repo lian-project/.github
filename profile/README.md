@@ -9,10 +9,12 @@
 ### Start with a query
 
 - [**MiniLinq**](https://github.com/Lian-Project/mini-linq) compiles joins, filters and projections over Rust data. Its checked intermediate programs record decisions such as join order and index selection.
-- [**SRDatalog**](https://github.com/Lian-Project/mini-linq/tree/main/frontends/datalog) adds recursion. It decides which facts are new in each round and uses MiniLinq to compile the queries inside the rules.
-- [**Workloads**](https://github.com/Lian-Project/mini-linq/tree/main/benchmarks) include deterministic data generators, comparison scripts and answer checks. [Applications](https://github.com/Lian-Project/mini-linq/tree/main/applications) include program analyses and decision-support queries.
+- [**SRDatalog**](https://github.com/lian-project/srdatalog) adds recursion. It decides which facts are new in each round and uses MiniLinq to compile the queries inside the rules.
+- [**Relational workloads**](https://github.com/lian-project/mini-linq/tree/main/benchmarks) include deterministic data generators, comparison scripts and answer checks. [Program analyses](https://github.com/lian-project/srdatalog/tree/main/applications) exercise recursive rules on real graphs.
 
-[Run the CPU examples](https://github.com/Lian-Project/mini-linq#quick-start) · [Use the Rust APIs](https://github.com/Lian-Project/mini-linq/blob/main/doc/API.md) · [Explore the compiler](https://github.com/Lian-Project/mini-linq/blob/main/doc/DESIGN.md)
+[Run a join](https://github.com/lian-project/mini-linq#quick-start) · [Run recursive reachability](https://github.com/lian-project/srdatalog#quick-start) · [Explore the compiler](https://github.com/lian-project/mini-linq/blob/main/doc/DESIGN.md)
+
+SRDatalog builds from its own checkout. It pins [the relational compiler](https://github.com/lian-project/mini-linq/tree/e5fb65ad166fd9b74a1c0287128bfaf1f6c2d7ed) from [the MiniLinq split](https://github.com/lian-project/mini-linq/pull/1). For experiments that require the original combined tree, use [the integrated snapshot](https://github.com/lian-project/mini-linq/tree/1ad380f70e28abd732b12e15d5d4a3807a089808).
 
 ### Supporting repositories
 
