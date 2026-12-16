@@ -10,7 +10,7 @@ GitHub renders [profile/README.md](profile/README.md) on the public organization
 | --- | --- | --- |
 | `mini-linq` | `main` | A relational query compiler, planner and execution kernels for Rust. |
 | `srdatalog` | `main` | Compile recursive Datalog rules into Rust with MiniLinq, with sequential, parallel and experimental GPU execution. |
-| `workloads` | `main` | Query catalog, CodeQL predicate programs and benchmark workloads for MiniLinq and SRDatalog. |
+| `queries` | `main` | Query catalog for MiniLinq and SRDatalog: relational queries, recursive program analyses and reference answers. |
 | `syn_derive` | `lian/mini-linq` | Syntax derives for MiniLinq's checked intermediate languages. |
 | `cuda-oxide` | `lian/mini-linq` | Rust-to-CUDA compiler used by MiniLinq's GPU backend. |
 | `rccl` | `lian/mini-linq` | Rust CUDA primitives used by MiniLinq and SRDatalog. |

@@ -10,7 +10,7 @@
 
 - [**MiniLinq**](https://github.com/Lian-Project/mini-linq) compiles joins, filters and projections over Rust data. Its checked intermediate programs record decisions such as join order and index selection.
 - [**SRDatalog**](https://github.com/lian-project/srdatalog) adds recursion. It decides which facts are new in each round and uses MiniLinq to compile the queries inside the rules.
-- [**Workloads**](https://github.com/lian-project/workloads) indexes [application and benchmark queries](https://github.com/lian-project/workloads/blob/main/catalog/README.md) by input, result and implementation. Read the [CodeQL predicates](https://github.com/lian-project/workloads/tree/main/codeql) or compare [relational queries and SQL](https://github.com/lian-project/workloads/blob/main/catalog/classic.md).
+- [**Queries**](https://github.com/lian-project/queries) organizes application and benchmark programs in the [Query Catalog](https://github.com/lian-project/queries/blob/main/catalog/README.md) by input, result and implementation. Read the [CodeQL predicates](https://github.com/lian-project/queries/tree/main/codeql) or compare [relational queries and SQL](https://github.com/lian-project/queries/blob/main/catalog/classic.md).
 
 [Run a join](https://github.com/lian-project/mini-linq#quick-start) · [Run recursive reachability](https://github.com/lian-project/srdatalog#quick-start) · [Explore the compiler](https://github.com/lian-project/mini-linq/blob/main/doc/DESIGN.md)
 
